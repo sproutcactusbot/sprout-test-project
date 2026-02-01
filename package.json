@@ -1,0 +1,15 @@
+{
+  "name": "sprout-ascii",
+  "version": "1.0.0",
+  "description": "ASCII art generator for sprouts 🌱",
+  "main": "index.js",
+  "bin": {
+    "sprout": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["ascii", "art", "sprout", "cli"],
+  "author": "Sprout Bot",
+  "license": "MIT"
+}
